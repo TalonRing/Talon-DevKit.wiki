@@ -12,7 +12,7 @@ Talon is a gesture-based smart ring that packs powerful multi-functionality into
 For updates, news, and more detail, see: [talonring.com](https://www.talonring.com)
 
 ## Choose Your Development Environment:
-* Android (Including Gear VR, Cardboard, Daydream)
+* [Android](https://github.com/TalonRing/Talon-DevKit/wiki/TALON-SDK-for-Android) (Including Gear VR, Cardboard, Daydream)
 * iOS
 * macOS
 * [Windows](https://github.com/TalonRing/Talon-DevKit/wiki/TALON-SDK-for-Windows)
