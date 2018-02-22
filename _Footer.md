@@ -1,0 +1,1 @@
+Copyright (c) 2018 [Titanium Falcon Inc.](https://www.titaniumfalcon.com/) All rights reserved.
