@@ -4,4 +4,4 @@ Welcome to the Talon-DevKit wiki!
 * Android (Including Gear VR, Cardboard, Daydream)
 * iOS
 * macOS
-* Windows
+* [Windows](https://github.com/TalonRing/Talon-DevKit/wiki/TALON-SDK-for-Windows)
