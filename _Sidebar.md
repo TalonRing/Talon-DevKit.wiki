@@ -1,4 +1,4 @@
-[TALON SDK](https://github.com/TalonRing/Talon-DevKit/wiki/Get-Started-with-TALON-SDK)
+[TALON SDK Wiki Home](https://github.com/TalonRing/Talon-DevKit/wiki)
 * Android
 * iOS
 * macOS
