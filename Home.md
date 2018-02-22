@@ -16,3 +16,13 @@ For updates, news, and more detail, see: [talonring.com](https://www.talonring.c
 * iOS
 * macOS
 * [Windows](https://github.com/TalonRing/Talon-DevKit/wiki/TALON-SDK-for-Windows)
+
+## TALON App (Android)
+Use it to update TALON firmware
+
+[Download TALON App](https://www.dropbox.com/s/alfhdowoysrz1cy/TalonApp-debug.apk?dl=0)
+
+## TALON Firmware
+Please save it to Android device /Download folder
+
+[1.161](https://www.dropbox.com/s/jf230ksevzcxt25/TalonFW_OAD_V6_1.161.bin?dl=0)
