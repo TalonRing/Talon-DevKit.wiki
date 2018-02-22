@@ -13,8 +13,8 @@ For updates, news, and more detail, see: [talonring.com](https://www.talonring.c
 
 ## Choose Your Development Environment:
 * [Android](https://github.com/TalonRing/Talon-DevKit/wiki/TALON-SDK-for-Android) (Including Gear VR, Cardboard, Daydream)
-* iOS
-* macOS
+* [iOS](https://github.com/TalonRing/Talon-DevKit/wiki/TALON-SDK-for-iOS)
+* [macOS](https://github.com/TalonRing/Talon-DevKit/wiki/TALON-SDK-for-macOS)
 * [Windows](https://github.com/TalonRing/Talon-DevKit/wiki/TALON-SDK-for-Windows)
 
 ## TALON App (Android)
