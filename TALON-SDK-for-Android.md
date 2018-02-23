@@ -1,7 +1,7 @@
 Use the TALON SDK to build apps for Android. This guide shows you how to set up Unity for TALON development and use the sample app.
 
-## Open the Talon SDK Sample with Unity
-1. Check out the `Talon-DevKit` project from Github.
+## Open Talon SDK Sample with Unity
+1. Check out `Talon-DevKit` project from Github.
 1. Open [Unity](https://unity3d.com/get-unity/download).
 1. Open the project with Unity.
 
