@@ -138,3 +138,6 @@ int main()
     return 0;
 }
 ```
+
+-----
+***For more about how to use the APIs, please check out C# code for reference***
