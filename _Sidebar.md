@@ -3,4 +3,6 @@
 * [iOS](https://github.com/TalonRing/Talon-DevKit/wiki/TALON-SDK-for-iOS)
 * [macOS](https://github.com/TalonRing/Talon-DevKit/wiki/TALON-SDK-for-macOS)
 * [Windows](https://github.com/TalonRing/Talon-DevKit/wiki/TALON-SDK-for-Windows)
+  * [Raw Windows C API](https://github.com/TalonRing/Talon-DevKit/wiki/How-to-use-raw-Windows-C---API)
 * [TALON-SDK-Interfaces](https://github.com/TalonRing/Talon-DevKit/wiki/TALON-SDK-Interfaces)
+* [FAQs](https://github.com/TalonRing/Talon-DevKit/wiki/FAQs)
